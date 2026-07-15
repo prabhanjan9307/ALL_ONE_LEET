@@ -76,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
