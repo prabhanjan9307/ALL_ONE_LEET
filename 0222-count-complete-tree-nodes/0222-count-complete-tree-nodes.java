@@ -22,10 +22,6 @@ class Solution {
         int leftHeight = leftHeight(root);
         int rightHeight = rightHeight(root);
 
-        if (leftHeight == rightHeight) {
-            return (1 << leftHeight) - 1;
-        }
-
         return 1 + countNodes(root.left) + countNodes(root.right);
     }
 
