@@ -84,15 +84,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 ## Design
 |  |
 | ------- |
@@ -103,4 +106,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0232-implement-queue-using-stacks) |
+## Array
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
