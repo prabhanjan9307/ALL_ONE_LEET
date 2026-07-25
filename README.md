@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
 ## Linked List
 |  |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
 | [0234-palindrome-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 ## Recursion
@@ -147,4 +149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0003-longest-substring-without-repeating-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
