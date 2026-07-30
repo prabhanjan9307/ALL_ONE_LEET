@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0008-string-to-integer-atoi) |
+| [0012-integer-to-roman](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0012-integer-to-roman) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
 ## Linked List
 |  |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0012-integer-to-roman) |
 | [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 ## Binary Search
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0012-integer-to-roman) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
