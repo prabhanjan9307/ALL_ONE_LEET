@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0077-combinations](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0077-combinations) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0058-length-of-last-word) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
@@ -187,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
