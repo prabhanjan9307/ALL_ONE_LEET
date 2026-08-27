@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0058-length-of-last-word) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
 ## Linked List
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0021-merge-two-sorted-lists) |
+| [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0234-palindrome-linked-list) |
 ## Interactive
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
+| [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
@@ -235,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
+## Greedy
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
