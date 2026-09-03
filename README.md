@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0039-combination-sum) |
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0283-move-zeroes) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0037-sudoku-solver) |
+| [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0191-number-of-1-bits) |
 ## Binary Search Tree
@@ -269,4 +273,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
