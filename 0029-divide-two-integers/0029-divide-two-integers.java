@@ -4,26 +4,27 @@ class Solution {
             return Integer.MAX_VALUE;
         }
 
-        boolean negative = (dividend < 0) ^ (divisor < 0);
-
-        long dvd = Math.abs((long) dividend);
-        long dvs = Math.abs((long) divisor);
-
+        long a = Math.abs((long) dividend);
+        long b = Math.abs((long) divisor);
         int result = 0;
 
-        while (dvd >= dvs) {
-            long temp = dvs;
+        while (a >= b) {
+            long temp = b;
             int multiple = 1;
 
-            while (dvd >= (temp << 1)) {
+            while (a >= (temp << 1)) {
                 temp <<= 1;
                 multiple <<= 1;
             }
 
-            dvd -= temp;
+            a -= temp;
             result += multiple;
         }
 
-        return negative ? -result : result;
+        if ((dividend < 0) ^ (divisor < 0)) {
+            result = -result;
+        }
+
+        return result;
     }
 }
