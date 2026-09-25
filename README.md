@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0145-binary-tree-postorder-traversal) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0049-group-anagrams) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0070-climbing-stairs) |
 ## Memoization
@@ -251,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 ## Divide and Conquer
 |  |
 | ------- |
