@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0039-combination-sum) |
+| [0051-n-queens](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0077-combinations) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
