@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0144-binary-tree-preorder-traversal) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
