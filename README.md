@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0226-invert-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Tree
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0077-combinations) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
+| [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
 ## String
 |  |
 | ------- |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
 | [0242-valid-anagram](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
+| [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0921-minimum-add-to-make-parentheses-valid) |
