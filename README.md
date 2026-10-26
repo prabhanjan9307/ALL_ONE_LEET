@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0100-same-tree) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0100-same-tree) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0039-combination-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0077-combinations) |
+| [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0032-longest-valid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0070-climbing-stairs) |
+| [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
@@ -327,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0098-validate-binary-search-tree) |
 ## Quicksort
