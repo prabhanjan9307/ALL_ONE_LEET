@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0191-number-of-1-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Design
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Hash Table
 |  |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Memoization
 |  |
 | ------- |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0037-sudoku-solver](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0073-set-matrix-zeroes) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Algorithm X
 |  |
 | ------- |
