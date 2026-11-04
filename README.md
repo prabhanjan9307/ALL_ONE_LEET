@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0002-add-two-numbers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0190-reverse-bits) |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Enumeration
@@ -428,4 +431,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
