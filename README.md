@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0004-median-of-two-sorted-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0278-first-bad-version) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0283-move-zeroes) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -448,4 +451,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0128-longest-consecutive-sequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
