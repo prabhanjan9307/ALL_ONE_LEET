@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0112-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0145-binary-tree-postorder-traversal) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0112-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0145-binary-tree-postorder-traversal) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0112-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0145-binary-tree-postorder-traversal) |
@@ -329,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
 | [3665-twisted-mirror-path-count](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3665-twisted-mirror-path-count) |
@@ -460,4 +464,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
