@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0191-number-of-1-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0338-counting-bits) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Design
 |  |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
+| [0338-counting-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0338-counting-bits) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
 | [3665-twisted-mirror-path-count](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
