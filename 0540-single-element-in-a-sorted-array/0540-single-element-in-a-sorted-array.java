@@ -1,12 +1,18 @@
 class Solution {
     public int singleNonDuplicate(int[] nums) {
-        for (int i = 0; i < nums.length; i++) {
-            if (i + 1 < nums.length && nums[i] == nums[i + 1]) {
-                i++; 
+        int l = 0, r = nums.length;
+        while (l < r) {
+            int mid = l + (r - l) / 2;
+            if (mid % 2 == 0) {
+                if (mid < nums.length - 1  && nums[mid] == nums[mid + 1]) {
+                    l = mid + 1;
+                } else r = mid;
             } else {
-                return nums[i];
+                if (mid > 0 && nums[mid] == nums[mid - 1]) {
+                    l = mid + 1;
+                } else r = mid;
             }
         }
-        return 0;
+        return nums[l];
     }
 }
