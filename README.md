@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0278-first-bad-version](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
+| [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
+| [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
