@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0061-rotate-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0018-4sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0242-valid-anagram) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0061-rotate-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0234-palindrome-linked-list) |
@@ -374,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0004-median-of-two-sorted-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0191-number-of-1-bits) |
@@ -465,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
