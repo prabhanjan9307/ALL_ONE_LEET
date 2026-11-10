@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0232-implement-queue-using-stacks](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0394-decode-string) |
+| [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0856-score-of-parentheses) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
+| [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0283-move-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
@@ -460,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Monotonic Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 ## Graph Theory
 |  |
@@ -492,4 +496,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
