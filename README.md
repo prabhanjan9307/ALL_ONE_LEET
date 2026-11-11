@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
 ## Array
 |  |
 | ------- |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0229-majority-element-ii) |
+| [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
 |  |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
+| [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Enumeration
@@ -514,4 +518,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
