@@ -1,54 +1,35 @@
+import java.util.*;
+
 class Solution {
-    public static List<List<Integer>> fourSum(int[] nums, int target) {
-        List<List<Integer>> so=new ArrayList<>();
-        Arrays.sort(nums);
-        for(int i=0;i<nums.length-3;i++)
-        {
-            if(i>0&&nums[i]==nums[i-1])
-            {
-                continue;
-            }
-            for(int j=i+1;j<nums.length-2;j++)
-            {
-                if(j>i+1&&nums[j]==nums[j-1])
-                {
-                    continue;
-                }
-                int left=j+1;
-                int right=nums.length-1;
-                while(left<right)
-                {
-                    long s=(long)nums[i]+nums[j]+nums[left]+nums[right];
-                 if(s==target){
-                    so.add(Arrays.asList(nums[i],nums[j],nums[left],nums[right]));
-                    while(left<right&&nums[left]==nums[left+1])
-                    {
-                        left++;
+    public List<List<Integer>> fourSum(int[] nums, int target) {
+        List<List<Integer>> lr = new ArrayList<>();
+        Arrays.sort(nums);                                
+        int n = nums.length;
+
+        for (int j = 0; j < n - 3; j++) {
+            if (j > 0 && nums[j] == nums[j - 1]) continue;
+
+            for (int i = j + 1; i < n - 2; i++) {    
+                if (i > j + 1 && nums[i] == nums[i - 1]) continue;
+
+                int l = i + 1;
+                int r = n - 1;
+                while (l < r) {
+                    long sum = (long) nums[j] + nums[i] + nums[l] + nums[r];  
+                    if (sum == target) {
+                        lr.add(Arrays.asList(nums[j], nums[i], nums[l], nums[r]));
+                        l++;
+                        r--;
+                        while (l < r && nums[l] == nums[l - 1]) l++;
+                        while (l < r && nums[r] == nums[r + 1]) r--;
+                    } else if (sum < target) {
+                        l++;
+                    } else {
+                        r--;
                     }
-                    while(left<right&&nums[right]==nums[right-1])
-                    {
-                        right--;
-                    }
-                    right--;
-                    left++;
-                 }
-                 else if(s<target)
-                 {
-                    left++;
-                 }
-                 else
-                 {
-                    right--;
-                 }
                 }
             }
         }
-        return so;
-    }
-    public static void main(String args[])
-    {
-        int arr[]={1,0,-1,0,-2,2};
-        int target=0;
-        System.out.print(fourSum(arr, target));
+        return lr;
     }
 }
