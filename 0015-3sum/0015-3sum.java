@@ -1,41 +1,31 @@
+import java.util.*;
 class Solution {
-    public static List<List<Integer>> threeSum(int[] nums) {
+    public List<List<Integer>> threeSum(int[] nums) {
+        List<List<Integer>> lr=new ArrayList<>();
         Arrays.sort(nums);
-        List<List<Integer>> so=new ArrayList<>();
         for(int i=0;i<nums.length;i++)
         {
+            if(nums[i]>0)
+            break;
             if(i>0&&nums[i]==nums[i-1])
-                continue;
-            int left=i+1;
-            int right=nums.length-1;
-            while(left<right)
+            continue;
+            int l=i+1;int r=nums.length-1;
+            while(l<r)
             {
-                int s=nums[i]+nums[left]+nums[right];
-                if(s==0)
-                {
-                    so.add(Arrays.asList(nums[i],nums[left],nums[right]));
-                while(left<right&&nums[left]==nums[left+1])
-                {
-                    left++;
+                int sum=nums[i]+nums[r]+nums[l];
+                if(sum==0){
+                    lr.add(Arrays.asList(nums[i],nums[r],nums[l]));
+                    l++;
+                    r--;
+            while(l<r&&nums[l]==nums[l-1])l++;
+            while(l<r&&nums[r]==nums[r+1])r--;
                 }
-                while(left<right&&nums[right]==nums[right-1])
-                {
-                    right--;
-                }
-                left++;
-                right--;
-            }
-                else if(s<0)
-                    left++;
+                else if(sum<0)
+                l++;
                 else
-                    right--;
+                r--;
             }
         }
-        return so;
-    }
-    public static void main(String args[])
-    {
-        int arr[]={-1,0,1,2,-1,-4};
-        System.out.print(threeSum(arr));
+        return lr;
     }
 }
