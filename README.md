@@ -257,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
+| [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0044-wildcard-matching](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0044-wildcard-matching) |
 | [0134-gas-station](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0134-gas-station) |
+| [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -530,4 +533,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0239-sliding-window-maximum) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
