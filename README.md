@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0338-counting-bits) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3665-twisted-mirror-path-count](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Memoization
@@ -515,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3364-minimum-positive-sum-subarray) |
 ## DP on Trees
 |  |
