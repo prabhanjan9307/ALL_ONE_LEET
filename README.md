@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2409-count-days-spent-together) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Linked List
