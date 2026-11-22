@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0164-maximum-gap) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0200-number-of-islands) |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0075-sort-colors](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0234-palindrome-linked-list) |
