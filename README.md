@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0278-first-bad-version](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0283-move-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0242-valid-anagram](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -327,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0242-valid-anagram](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -353,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0283-move-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Recursion
 |  |
 | ------- |
