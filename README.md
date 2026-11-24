@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2409-count-days-spent-together) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3665-twisted-mirror-path-count](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -506,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -581,4 +585,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0164-maximum-gap) |
+## Number Theory
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
