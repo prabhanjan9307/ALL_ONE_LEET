@@ -7,7 +7,7 @@ class Solution {
             minPrice = Math.min(minPrice, it[1]);
         }
 
-        // dp[i][b] = max copies using the first i items (first copies only), cost <= b
+        
         long[][] dp = new long[n + 1][budget + 1];
 
         for (int i = 1; i <= n; i++) {
