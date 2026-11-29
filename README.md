@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0242-valid-anagram](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
+| [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0856-score-of-parentheses) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0338-counting-bits) |
+| [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Design
 |  |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
