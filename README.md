@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
+| [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
+| [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Sorting
