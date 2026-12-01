@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0039-combination-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0077-combinations) |
+| [0089-gray-code](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0089-gray-code) |
 | [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0050-powx-n](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0029-divide-two-integers) |
+| [0089-gray-code](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0089-gray-code) |
 | [0190-reverse-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0222-count-complete-tree-nodes) |
