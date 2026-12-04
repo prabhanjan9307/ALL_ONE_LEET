@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [2409-count-days-spent-together](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Linked List
 |  |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
