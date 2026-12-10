@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Sorting
 |  |
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
+| [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3360-stone-removal-game) |
 ## Bracket Sequences
 |  |
