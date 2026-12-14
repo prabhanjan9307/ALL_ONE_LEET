@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0367-valid-perfect-square) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0191-number-of-1-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0240-search-a-2d-matrix-ii) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -561,11 +564,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Segment Tree
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Monotonic Stack
 |  |
@@ -587,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0023-merge-k-sorted-lists](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0148-sort-list) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -613,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 | [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 ## Pigeonhole Principle
 |  |
@@ -651,4 +658,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0327-count-of-range-sum) |
 <!---LeetCode Topics End-->
