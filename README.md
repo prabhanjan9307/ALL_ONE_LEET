@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0200-number-of-islands](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
+| [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0200-number-of-islands](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
+| [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0073-set-matrix-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0240-search-a-2d-matrix-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Algorithm X
