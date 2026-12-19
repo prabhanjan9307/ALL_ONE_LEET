@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2256-minimum-average-difference) |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0287-find-the-duplicate-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
