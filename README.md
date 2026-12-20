@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2104-sum-of-subarray-ranges) |
 ## Backtracking
 |  |
 | ------- |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -589,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0316-remove-duplicate-letters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0316-remove-duplicate-letters) |
 | [0456-132-pattern](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2104-sum-of-subarray-ranges) |
 ## Graph Theory
 |  |
 | ------- |
