@@ -309,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0350-intersection-of-two-arrays-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -626,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2256-minimum-average-difference) |
