@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0189-rotate-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -688,4 +689,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0208-implement-trie-prefix-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
