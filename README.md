@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
+| [0720-longest-word-in-dictionary](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0720-longest-word-in-dictionary) |
 | [0856-score-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0560-subarray-sum-equals-k](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0704-binary-search) |
+| [0720-longest-word-in-dictionary](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0720-longest-word-in-dictionary) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1004-max-consecutive-ones-iii) |
 | [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0560-subarray-sum-equals-k) |
+| [0720-longest-word-in-dictionary](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0720-longest-word-in-dictionary) |
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -392,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0389-find-the-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0389-find-the-difference) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0561-array-partition) |
+| [0720-longest-word-in-dictionary](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0720-longest-word-in-dictionary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -689,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0208-implement-trie-prefix-tree) |
+| [0720-longest-word-in-dictionary](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0720-longest-word-in-dictionary) |
 ## Brainteaser
 |  |
 | ------- |
