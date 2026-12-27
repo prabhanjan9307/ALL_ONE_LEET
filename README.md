@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Linked List
 |  |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [3411-maximum-subarray-with-equal-products](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0043-multiply-strings](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0043-multiply-strings) |
 | [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
