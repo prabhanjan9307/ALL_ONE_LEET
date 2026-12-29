@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0095-unique-binary-search-trees-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 | [0216-combination-sum-iii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0301-remove-invalid-parentheses) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0058-length-of-last-word](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0058-length-of-last-word) |
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0257-binary-tree-paths) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0134-gas-station) |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0162-find-peak-element) |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0049-group-anagrams](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0128-longest-consecutive-sequence) |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0208-implement-trie-prefix-tree) |
@@ -471,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0097-interleaving-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0097-interleaving-string) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0300-longest-increasing-subsequence) |
 | [0338-counting-bits](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0338-counting-bits) |
 | [0678-valid-parenthesis-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0678-valid-parenthesis-string) |
@@ -485,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0070-climbing-stairs) |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -702,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Trie
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0208-implement-trie-prefix-tree) |
 | [0720-longest-word-in-dictionary](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0720-longest-word-in-dictionary) |
 ## Brainteaser
