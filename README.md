@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2256-minimum-average-difference) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | [0904-fruit-into-baskets](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0904-fruit-into-baskets) |
 | [1357-apply-discount-every-n-orders](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Sorting
@@ -584,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 | ------- |
 | [0169-majority-element](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
