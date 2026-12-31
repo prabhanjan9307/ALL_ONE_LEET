@@ -628,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using[
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/1791-find-center-of-star-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/prabhanjan9307/ALL_ONE_LEET/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
